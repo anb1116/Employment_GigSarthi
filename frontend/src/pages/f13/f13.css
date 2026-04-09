@@ -1,0 +1,161 @@
+.f13-wrap {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0b1226, #111827);
+  color: #e5e7eb;
+  padding: 28px 20px 48px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.f13-hero,
+.f13-content {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.f13-hero {
+  background: rgba(17, 24, 39, 0.75);
+  border: 1px solid #374151;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 14px;
+}
+
+.f13-chip {
+  display: inline-block;
+  font-size: 12px;
+  color: #a5b4fc;
+  background: #312e81;
+  border: 1px solid #4f46e5;
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.f13-hero h1 {
+  margin: 10px 0 8px;
+  color: #c7d2fe;
+}
+
+.f13-hero p {
+  margin: 0 0 14px;
+  color: #9ca3af;
+  line-height: 1.6;
+}
+
+.f13-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.f13-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.f13-error,
+.f13-success {
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.f13-error {
+  background: #450a0a;
+  border: 1px solid #991b1b;
+  color: #fecaca;
+}
+
+.f13-success {
+  background: #052e16;
+  border: 1px solid #166534;
+  color: #bbf7d0;
+}
+
+.f13-content {
+  display: grid;
+  gap: 12px;
+}
+
+.f13-card {
+  background: rgba(17, 24, 39, 0.75);
+  border: 1px solid #374151;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.f13-card h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #cbd5e1;
+}
+
+.f13-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+}
+
+.f13-metric {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.f13-metric span {
+  display: block;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.f13-metric strong {
+  font-size: 18px;
+  color: #f8fafc;
+}
+
+.f13-chart {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #334155;
+}
+
+.f13-insight {
+  margin: 8px 0 0;
+  color: #93c5fd;
+}
+
+.f13-table-wrap {
+  overflow: auto;
+}
+
+.f13-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+}
+
+.f13-table th,
+.f13-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid #334155;
+}
+
+.f13-table th {
+  color: #93c5fd;
+}
+
+.f13-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.f13-list li {
+  margin-bottom: 6px;
+  color: #d1d5db;
+}
